@@ -14,16 +14,20 @@ Claude Code 向けの Skill 集。
 
 各 Skill の詳細は配下の `SKILL.md` を参照。
 
+## 収録プラグイン（hook）
+
+- [`plugins/japanese-reply/`](plugins/japanese-reply/README.md) — Claude Code の最終回答が英語になったとき、日本語で書き直させる。Spinel があればネイティブバイナリにコンパイルして動く
+
 ## インストール
 
 Claude Code Plugin Marketplace 経由:
 
 ```
 /plugin marketplace add dominion525/agent-skills
-/plugin install gsearch@dominion525-skills   # gsearch / goose / loki-activity / jetdb-cli / tgltrk
+/plugin install gsearch@dominion525-skills   # gsearch / goose / loki-activity / jetdb-cli / tgltrk / japanese-reply
 ```
 
-Vercel skills CLI 経由:
+Vercel skills CLI 経由（Skill のみ。`japanese-reply` は対象外）:
 
 ```
 npx skills add dominion525/agent-skills --skill gsearch -a claude-code
