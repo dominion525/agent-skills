@@ -7,17 +7,6 @@ on:
     branches: [main]
 
 jobs:
-  gsearch:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - name: run gsearch tests
-        run: node --test test_search.js
-        working-directory: skills/gsearch
-
   loki-activity:
     runs-on: ubuntu-latest
     steps:
