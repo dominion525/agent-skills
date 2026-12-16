@@ -14,16 +14,20 @@ A collection of Skills for Claude Code.
 
 See each `SKILL.md` for details.
 
+## Included Plugins (hooks)
+
+- [`plugins/japanese-reply/`](plugins/japanese-reply/README.md) — Makes Claude Code rewrite its final answer in Japanese when it comes back in English. Compiled to a native binary when Spinel is installed (README in Japanese)
+
 ## Installation
 
 Via Claude Code Plugin Marketplace:
 
 ```
 /plugin marketplace add dominion525/agent-skills
-/plugin install gsearch@dominion525-skills   # gsearch / goose / loki-activity / jetdb-cli / tgltrk
+/plugin install gsearch@dominion525-skills   # gsearch / goose / loki-activity / jetdb-cli / tgltrk / japanese-reply
 ```
 
-Via Vercel skills CLI:
+Via Vercel skills CLI (Skills only; `japanese-reply` is not available here):
 
 ```
 npx skills add dominion525/agent-skills --skill gsearch -a claude-code

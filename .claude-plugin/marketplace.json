@@ -37,6 +37,11 @@
       "source": "./",
       "description": "Toggl Track の時間計測を CLI から操作する",
       "skills": ["./skills/tgltrk"]
+    },
+    {
+      "name": "japanese-reply",
+      "source": "./plugins/japanese-reply",
+      "description": "Claude Code の最終回答が英語になったとき、日本語で書き直させる Stop hook"
     }
   ]
 }

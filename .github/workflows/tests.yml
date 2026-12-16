@@ -44,3 +44,14 @@ jobs:
       - name: run heatmap.py tests
         run: uv run --with pytest --with freezegun --with rich --with Pillow pytest test_heatmap.py -v
         working-directory: skills/loki-activity/scripts
+
+  japanese-reply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.4'
+      - name: run japanese-reply tests
+        run: bash tests/test-japanese-reply.sh
+        working-directory: plugins/japanese-reply
