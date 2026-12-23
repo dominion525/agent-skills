@@ -6,7 +6,6 @@ A collection of Skills for Claude Code.
 
 ## Included Skills
 
-- `skills/gsearch/` — Returns grounded Google search results via Gemini's `google_search`
 - `skills/goose/` — Delegates self-contained agentic tasks to Gemini via the Goose CLI
 - `skills/loki-activity/` — Aggregates Claude Code activity from Grafana Loki
 - `skills/jetdb-cli/` — Read-only CLI for Microsoft Access (.mdb/.accdb) databases
@@ -24,11 +23,11 @@ Via Claude Code Plugin Marketplace:
 
 ```
 /plugin marketplace add dominion525/agent-skills
-/plugin install gsearch@dominion525-skills   # gsearch / goose / loki-activity / jetdb-cli / tgltrk / japanese-reply
+/plugin install tgltrk@dominion525-skills   # goose / loki-activity / jetdb-cli / tgltrk / japanese-reply
 ```
 
 Via Vercel skills CLI (Skills only; `japanese-reply` is not available here):
 
 ```
-npx skills add dominion525/agent-skills --skill gsearch -a claude-code
+npx skills add dominion525/agent-skills --skill tgltrk -a claude-code
 ```

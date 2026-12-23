@@ -9,12 +9,6 @@
   },
   "plugins": [
     {
-      "name": "gsearch",
-      "source": "./",
-      "description": "Gemini google_search でグラウンディングされた Google 検索を返す",
-      "skills": ["./skills/gsearch"]
-    },
-    {
       "name": "goose",
       "source": "./",
       "description": "Goose CLI 経由で Gemini に自走タスクを委譲する",
