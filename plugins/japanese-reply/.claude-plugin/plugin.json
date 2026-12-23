@@ -1,0 +1,10 @@
+{
+  "name": "japanese-reply",
+  "version": "0.1.0",
+  "description": "Claude Code の最終回答が英語になったとき、日本語で書き直させる Stop hook",
+  "author": {
+    "name": "dominion525",
+    "url": "https://github.com/dominion525"
+  },
+  "license": "MIT"
+}
