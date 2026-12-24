@@ -10,12 +10,12 @@ CLAUDE.md や `language` の設定で日本語を指定していても、長い�
 
 ### 1. Spinel を入れる（推奨）
 
-Spinel が無くても Ruby で動きますが、入れておくと hook の起動が速くなります。手元の Apple Silicon の Mac では、起動スクリプトも含めた hook 1 回の時間が、Ruby で約 11 ms、Spinel のバイナリで約 5 ms でした。
+Spinel が無くても Ruby で動きますが、入れておくと hook の起動が速くなります。手元の Mac（M4、Ruby 4.0.10、Spinel 2026.12.22.1）では、起動スクリプトも含めた hook 1 回の時間が、Ruby で約 16 ms、Spinel のバイナリで約 9 ms でした。
 
 Homebrew の公式リポジトリや RubyGems には無いので、ソースからビルドします。C コンパイラ（macOS なら Xcode Command Line Tools）と、Prism が使える Ruby（3.3 以降は標準で入っています）が必要です。
 
 ```bash
-git clone https://github.com/matz/spinel ~/src/spinel
+git clone --branch 2026.12.22.1 https://github.com/matz/spinel ~/src/spinel
 make -C ~/src/spinel deps
 make -C ~/src/spinel
 make -C ~/src/spinel install PREFIX="$HOME/.local"
@@ -23,7 +23,7 @@ make -C ~/src/spinel install PREFIX="$HOME/.local"
 
 `~/.local/bin` に PATH を通し、`spinel --version` で確認します。
 
-リリース版 2026.11.29 は、判定で使う `\p{Hiragana}` に対応していません。上の手順のとおり `master` からビルドしてください。対応していない版ではコンパイルに失敗し、hook は Ruby のまま動きます。
+判定で使う `\p{Hiragana}` には、リリース版 2026.12.22.1 で対応していることを確認しています。2026.11.29 は対応していません。対応していない版ではコンパイルに失敗し、hook は Ruby のまま動きます。
 
 ### 2. プラグインを入れる
 
